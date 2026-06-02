@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Адаптивний макет — LEFT / MAIN / RIGHT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- ============ HEADER з дворівневим меню ============ -->
+    <header class="header" id="top">
+      <h1 class="brand">
+        <span class="brand-mark">◆</span>
+        <span class="brand-name">Manderra</span>
+      </h1>
+
+      <nav class="nav" aria-label="Головне меню">
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#" class="nav-link">Подорожі</a>
+            <ul class="submenu">
+              <li><a href="#">Гори</a></li>
+              <li><a href="#">Узбережжя</a></li>
+              <li><a href="#">Міста</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">Тури</a>
+            <ul class="submenu">
+              <li><a href="#">Групові</a></li>
+              <li><a href="#">Індивідуальні</a></li>
+              <li><a href="#">Сімейні</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">Послуги</a>
+            <ul class="submenu">
+              <li><a href="#">Бронювання</a></li>
+              <li><a href="#">Страхування</a></li>
+              <li><a href="#">Трансфер</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">Контакти</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ============ LEFT: слайдер ============ -->
+    <aside class="left">
+      <h2 class="block-title">Галерея</h2>
+      <div class="slider" id="slider">
+        <div class="slides" id="slides">
+          <figure class="slide"><img src="images/slide1.jpg" alt="Природа" loading="lazy"></figure>
+          <figure class="slide"><img src="images/slide2.jpg" alt="Архітектура" loading="lazy"></figure>
+          <figure class="slide"><img src="images/slide3.jpg" alt="Подорожі" loading="lazy"></figure>
+          <figure class="slide"><img src="images/slide4.jpg" alt="Місто" loading="lazy"></figure>
+        </div>
+        <button class="slider-btn prev" type="button" aria-label="Попереднє">‹</button>
+        <button class="slider-btn next" type="button" aria-label="Наступне">›</button>
+        <div class="dots" id="dots"></div>
+      </div>
+    </aside>
+
+    <!-- ============ MAIN: акордеон ============ -->
+    <main class="main">
+      <h2 class="block-title">Часті запитання</h2>
+      <p class="lead">Усе, що варто знати перед подорожжю з нами.</p>
+
+      <div class="accordion" id="accordion">
+        <div class="acc-item">
+          <button class="acc-header" type="button" aria-expanded="false">
+            <span>Як забронювати тур?</span><span class="acc-icon">+</span>
+          </button>
+          <div class="acc-body">
+            <p>Оберіть напрямок у розділі «Тури», заповніть форму бронювання нижче, і наш менеджер зв'яжеться з вами протягом дня для підтвердження деталей.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-header" type="button" aria-expanded="false">
+            <span>Що входить у вартість?</span><span class="acc-icon">+</span>
+          </button>
+          <div class="acc-body">
+            <p>У базовий пакет входять проживання, трансфер від аеропорту та супровід гіда. Харчування та екскурсії можна додати окремо під час оформлення.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-header" type="button" aria-expanded="false">
+            <span>Чи можна скасувати бронювання?</span><span class="acc-icon">+</span>
+          </button>
+          <div class="acc-body">
+            <p>Так. Безкоштовне скасування можливе не пізніше ніж за 14 днів до дати виїзду. Пізніше утримується частина передоплати згідно з умовами договору.</p>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-header" type="button" aria-expanded="false">
+            <span>Чи потрібна страховка?</span><span class="acc-icon">+</span>
+          </button>
+          <div class="acc-body">
+            <p>Медична страховка обов'язкова для всіх міжнародних напрямків. Ми можемо оформити її за вас — просто позначте відповідну опцію у формі.</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ============ RIGHT: форма ============ -->
+    <aside class="right">
+      <h2 class="block-title">Заявка на тур</h2>
+      <form class="form" action="#" method="post">
+        <div class="field">
+          <label for="name">Ім'я та прізвище</label>
+          <input type="text" id="name" name="name" placeholder="Іван Петренко" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Електронна пошта</label>
+          <input type="email" id="email" name="email" placeholder="you@mail.com" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" name="phone" placeholder="+380 __ ___ __ __">
+        </div>
+
+        <div class="field">
+          <label for="destination">Напрямок</label>
+          <select id="destination" name="destination">
+            <option value="">— оберіть —</option>
+            <option>Гори</option>
+            <option>Узбережжя</option>
+            <option>Міста</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="date">Дата виїзду</label>
+          <input type="date" id="date" name="date">
+        </div>
+
+        <div class="field">
+          <label for="message">Коментар</label>
+          <textarea id="message" name="message" rows="3" placeholder="Ваші побажання..."></textarea>
+        </div>
+
+        <div class="field checkbox">
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">Погоджуюся з умовами обробки даних</label>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Надіслати</button>
+          <button type="reset" class="btn btn-ghost">Очистити</button>
+        </div>
+      </form>
+    </aside>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="footer-col">
+        <h3>Manderra</h3>
+        <p>Подорожі, що залишаються в пам'яті.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Розділи</h4>
+        <ul>
+          <li><a href="#">Подорожі</a></li>
+          <li><a href="#">Тури</a></li>
+          <li><a href="#">Послуги</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакти</h4>
+        <ul>
+          <li>Київ, вул. Хрещатик, 1</li>
+          <li>+380 44 000 00 00</li>
+          <li>hello@manderra.ua</li>
+        </ul>
+      </div>
+      <p class="copyright">© 2026 Manderra. Усі права захищені.</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
